@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ✅ Toast should be inside body -->
+<div id="toast" class="toast hidden">
+  <span id="toastMsg"></span>
+  <button onclick="closeToast()">✖</button>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h1>🌤 Weather App</h1>
+
+    <div class="search">
+      <input type="text" id="city" placeholder="Enter city...">
+      <button id="btn">Search</button>
+    </div>
+
+    <div id="loading" class="hidden">⏳ Loading...</div>
+    <div id="error" class="error hidden"></div>
+
+    <div id="result" class="hidden">
+      <h2 id="temp"></h2>
+      <p id="desc"></p>
+      <p id="hum"></p>
+      <p id="wind"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
